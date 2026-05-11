@@ -17,7 +17,7 @@ This dataset was generated to simulate realistic e-recruitment scenarios while i
 ## Directory Structure
 
 ```
-dataset-repo/
+erecruitment-fairness-dataset/
 │
 ├── README.md                 # This file
 ├── LICENSE                   # Licensing information
@@ -82,7 +82,7 @@ You can easily generate the datasets yourself by running the provided generation
 1. **Clone the Repository**
    ```bash
    git clone <repository-url>
-   cd dataset-repo
+   cd erecruitment-fairness-dataset
    ```
 
 2. **Install Dependencies**
